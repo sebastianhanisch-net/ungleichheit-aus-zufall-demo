@@ -2,7 +2,7 @@
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-ungleichheit-aus-zufall-demo.streamlit.app/)**
 
-Einzeldemo im Portfolio „Sebastian Hanisch – Operations Research und Machine Learning“. Alle Personen starten mit gleich viel Vermögen und tauschen
+Ergänzung zur Reihe **Dynamische Systeme: Ruhepunkt, Kreislauf, Chaos** für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Alle Personen starten mit gleich viel Vermögen und tauschen
 in zufällig gelosten Paaren. Die Demo zeigt, unter welcher Tauschregel sich das Vermögen bei wenigen sammelt und was dagegen hilft. Es ist ein kleines
 Spielzeugmodell aus der Literatur und keine Aussage über reale Vermögen.
 
@@ -51,7 +51,7 @@ Alle Zahlen gelten für 1000 Personen und die gemessene Art der Paarbildung.
 
 Die meisten haben am Ende fast nichts; die Rangkorrelation ordnet auch diese Kleinstvermögen.
 
-**3. Ein Vorteil für die ärmere Person stoppt die Ballung erst oberhalb der Schwelle; darunter bremst er sie nur.** Gini nach 20000 Runden (in Klammern nach 5000), Median über 5 Seeds:
+**3. Ein Vorteil für die ärmere Person bremst die Ballung; erst oberhalb der Schwelle wächst der Gini kaum noch.** Gini nach 20000 Runden (in Klammern nach 5000), Median über 5 Seeds:
 
 | Gewinnchance p | f = 0,2 (p* = 0,550) | f = 0,5 (p* = 0,631) |
 |---|---|---|
@@ -63,7 +63,7 @@ Die meisten haben am Ende fast nichts; die Rangkorrelation ordnet auch diese Kle
 | p* + 0,02 | 0,74 (0,74) | 0,90 (0,90) |
 | p* + 0,05 | 0,50 (0,50) | 0,73 (0,73) |
 
-Bis einschließlich p* steigt der Gini zwischen Runde 5000 und 20000 noch; dicht an der Schwelle ist nach endlich vielen Runden nichts entschieden.
+Bis einschließlich p* steigt der Gini zwischen Runde 5000 und 20000 noch (nahe 1 verdeckt die Rundung das), bei p* + 0,01 und f = 0,2 ebenfalls noch (0,86 auf 0,88); ab p* + 0,02 ist er zu beiden Zeitpunkten gleich. Dicht an der Schwelle ist nach endlich vielen Runden nichts entschieden.
 
 **4. Eine Abgabe begrenzt die Ungleichheit; wie hoch sie sein muss, hängt vor allem über chi/f² am Einsatzanteil.** Gini nach 10000 Runden, faire Münze, Median über 3 Seeds:
 
@@ -130,4 +130,4 @@ Gebaut mit Streamlit, Plotly, NumPy und fpdf2.
 
 ---
 
-Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html).
+Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). Mehr zur Reihe: [Dynamische Systeme: Ruhepunkt, Kreislauf, Chaos](https://sebastianhanisch.net/konzepte-dynamische-systeme.html).

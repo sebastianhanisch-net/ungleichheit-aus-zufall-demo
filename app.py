@@ -54,9 +54,22 @@ st.markdown(
     """
 Alle starten mit **gleich viel**, niemand ist klüger oder fleißiger, und in der Grundeinstellung ist jeder **Tausch fair**: eine Münze
 entscheidet, wer den Einsatz bekommt. Trotzdem kann am Ende fast das ganze Vermögen bei wenigen liegen. Hier lässt sich ausprobieren, **woran das hängt**
-und **was dagegen hilft**. Die Formeln stehen im Expander **📐 Mathematische Formulierung** ganz unten.
+und **was dagegen hilft**. Wer zuerst ohne Fachwörter lesen will, öffnet **💬 In einfachen Worten**. Die Formeln stehen im Expander **📐 Mathematische Formulierung** ganz unten.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/ungleichheit-aus-zufall-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Stellen Sie sich viele Menschen vor, die alle gleich viele Spielmarken haben. Immer wieder werden sie per Los zu Paaren zusammengestellt, und eine Münze entscheidet, wer den Einsatz bekommt. Der Einsatz ist ein fester Anteil dessen, was die **ärmere** Person besitzt. Jedes einzelne Spiel ist fair, und trotzdem gehört nach vielen Runden fast alles wenigen.
+
+Der Grund: Wer als ärmere Person einen Anteil verliert und beim nächsten Mal denselben Anteil gewinnt, hat weniger als vorher, weil sich der Gewinn auf einen kleineren Betrag bezieht. Die Demo zeigt das, vergleicht andere Tauschregeln und probiert aus, was eine Abgabe oder ein Vorteil für die ärmere Person daran ändern. Es ist ein Spielzeugmodell und keine Aussage über echte Vermögen.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/ungleichheit-aus-zufall-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 
 with st.expander("So funktioniert der Tausch", expanded=True):
     st.markdown(
@@ -223,9 +236,10 @@ else:
 # --- Formeln -------------------------------------------------------------------------------------------------------------------------------
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/ungleichheit-aus-zufall-erklaert.json, nicht von Hand ändern)
     st.markdown(
         r"""
-**Lesehilfe.** Gegeben sind n Personen mit Vermögen, gesucht ist, wie sich die Verteilung über viele Runden entwickelt.
+**Lesehilfe.** Gegeben sind $n$ Personen mit Vermögen, gesucht ist, wie sich die Verteilung über viele Runden entwickelt.
 
 | Symbol | Bedeutung |
 |---|---|
@@ -235,6 +249,12 @@ with st.expander("📐 Mathematische Formulierung"):
 | $p$ | Gewinnchance der ärmeren Person |
 | $\chi$ | Abgabe je Runde als Anteil |
 
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/ungleichheit-aus-zufall-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
+    st.markdown(
+        r"""
 **Ein Tausch** zwischen $i$ und $j$ mit $w_i \le w_j$: Einsatz $s = f \cdot w_i$. Mit Wahrscheinlichkeit $p$ wird $w_i$ um $s$ größer und
 $w_j$ um $s$ kleiner, sonst umgekehrt. Bei $w_i = w_j$ entscheidet eine faire Münze.
 
@@ -268,5 +288,5 @@ st.markdown("---")
 st.caption(
     "Diese Demo ist Teil des Portfolios von [Sebastian Hanisch](https://sebastianhanisch.net) – "
     "Operations Research und Machine Learning ([Über mich](https://sebastianhanisch.net/ueber-mich.html)). "
-    "Mehr zu den Demos: [Interaktive Demos](https://sebastianhanisch.net/demos.html)."
+    "Mehr zur Reihe: [Dynamische Systeme: Ruhepunkt, Kreislauf, Chaos](https://sebastianhanisch.net/konzepte-dynamische-systeme.html)."
 )
